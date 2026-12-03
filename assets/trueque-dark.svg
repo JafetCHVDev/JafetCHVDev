@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 152" width="830" height="152" role="img" aria-label="Trueque: Peer to peer native Bitcoin for NEAR, settled by NEAR Chain Signatures. No bridge, no wrapped BTC, no custodian.">
+<style>.in{opacity:0;animation:in .6s ease-out forwards}.bar{transform-origin:0 0;transform:scaleY(0);animation:bar .7s ease-out forwards}@keyframes in{to{opacity:1}}@keyframes bar{to{transform:scaleY(1)}}@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;transform:none!important}}</style>
+<rect x=".5" y=".5" width="829" height="151" rx="12" fill="#0d1117" stroke="#30363d"/>
+<rect class="bar" x="0" y="0" width="5" height="152" rx="2" fill="#14b8a6"/>
+<g class="in"><text x="30" y="44" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f6fc">Trueque</text>
+<rect x="725" y="24" width="93" height="26" rx="13" fill="#14b8a6" fill-opacity=".14" stroke="#14b8a6" stroke-opacity=".6"/><text x="772" y="41.5" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#f0f6fc">Cross-chain</text>
+<text x="30" y="76" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#9198a1">Peer to peer native Bitcoin for NEAR, settled by NEAR Chain Signatures. No bridge, no wrapped</text>
+<text x="30" y="96" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#9198a1">BTC, no custodian.</text>
+<rect x="30" y="122" width="46" height="24" rx="6" fill="#21262d"/><text x="53" y="138" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="12" fill="#c9d1d9">NEAR</text>
+<rect x="84" y="122" width="130" height="24" rx="6" fill="#21262d"/><text x="149" y="138" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="12" fill="#c9d1d9">Chain Signatures</text>
+<rect x="222" y="122" width="67" height="24" rx="6" fill="#21262d"/><text x="256" y="138" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="12" fill="#c9d1d9">Bitcoin</text>
+<rect x="297" y="122" width="88" height="24" rx="6" fill="#21262d"/><text x="341" y="138" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="12" fill="#c9d1d9">TypeScript</text>
+</g></svg>
